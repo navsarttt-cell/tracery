@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Tracery</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+    <div class="section-title">Color Detection</div>
+
+    <div class="row">
+        <label>Target Color</label>
+        <input type="color" id="targetColor" value="#ff0000" />
+    </div>
+
+    <div class="row">
+        <label>Threshold <span class="val" id="threshVal">30</span></label>
+        <input type="range" id="threshold" min="1" max="100" value="30" />
+    </div>
+
+    <div class="row">
+        <label>Blur <span class="val" id="blurVal">2</span></label>
+        <input type="range" id="blur" min="0" max="20" value="2" />
+    </div>
+
+    <div class="section-title">Bounding Box</div>
+
+    <div class="row">
+        <label>Show Bounding Box</label>
+        <input type="checkbox" id="showBBox" checked />
+    </div>
+
+    <div class="row">
+        <label>Border Color</label>
+        <input type="color" id="bboxColor" value="#00ff00" />
+    </div>
+
+    <div class="row">
+        <label>Border Width <span class="val" id="borderVal">2</span></label>
+        <input type="range" id="borderWidth" min="1" max="10" value="2" />
+    </div>
+
+    <div class="row">
+        <label>Fill Opacity <span class="val" id="fillOpVal">0</span></label>
+        <input type="range" id="fillOpacity" min="0" max="100" value="0" />
+    </div>
+
+    <div class="section-title">Center Marker</div>
+
+    <div class="row">
+        <label>Marker Type</label>
+        <select id="markerType">
+            <option value="none">None</option>
+            <option value="dot">Dot</option>
+            <option value="plus">Plus</option>
+            <option value="cross">Cross</option>
+        </select>
+    </div>
+
+    <div class="row">
+        <label>Marker Color</label>
+        <input type="color" id="markerColor" value="#ffffff" />
+    </div>
+
+    <div class="row">
+        <label>Marker Size <span class="val" id="markerSizeVal">10</span></label>
+        <input type="range" id="markerSize" min="4" max="40" value="10" />
+    </div>
+
+    <div class="section-title">Text Coordinates</div>
+
+    <div class="row">
+        <label>Show Coordinates</label>
+        <input type="checkbox" id="showCoords" />
+    </div>
+
+    <div class="row">
+        <label>Font Size <span class="val" id="fontSizeVal">12</span></label>
+        <input type="range" id="fontSize" min="8" max="36" value="12" />
+    </div>
+
+    <div class="section-title">Connection Lines</div>
+
+    <div class="row">
+        <label>Show Lines</label>
+        <input type="checkbox" id="showLines" />
+    </div>
+
+    <div class="row">
+        <label>Line Type</label>
+        <select id="lineType">
+            <option value="chain">Chain</option>
+            <option value="star">Star</option>
+            <option value="full">Full mesh</option>
+            <option value="mst">MST</option>
+        </select>
+    </div>
+
+    <div class="row">
+        <label>Line Color</label>
+        <input type="color" id="lineColor" value="#ffffff" />
+    </div>
+
+    <div class="section-title">Tracking</div>
+
+    <div class="row">
+        <label>Max Targets</label>
+        <input type="number" id="maxTargets" value="10" min="1" max="512" />
+    </div>
+
+    <div class="row">
+        <label>Work Area Only</label>
+        <input type="checkbox" id="workAreaOnly" checked />
+    </div>
+
+    <button id="btnTrack" class="btn-primary">▶ Run Tracker</button>
+    <button id="btnClear" class="btn-secondary">✕ Clear Overlays</button>
+
+    <div id="status" class="status"></div>
+
+    <script src="js/CSInterface.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
